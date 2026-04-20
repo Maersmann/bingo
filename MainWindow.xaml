@@ -1,0 +1,30 @@
+﻿<Window x:Class="Bingo.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Bingo"
+        mc:Ignorable="d"
+        Title="Bingo" Height="600" Width="900" WindowState="Maximized" ResizeMode="CanResize">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="#FF2D6A8B" Padding="12">
+            <TextBlock Text="BINGO" Foreground="White" FontSize="36" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center" />
+        </Border>
+
+        <UniformGrid x:Name="NumbersGrid" Grid.Row="1" Rows="10" Columns="9" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" />
+
+        <Border Grid.Row="2" Background="#FFEEEEEE" Padding="8">
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+                <Button x:Name="OpenRecentBtn" Content="Letzte 10" Padding="8" MinWidth="140" Margin="6,0" />
+                <Button x:Name="OpenRangesBtn" Content="Gezogene Zahlen" Padding="8" MinWidth="140" Margin="6,0" />
+                <Button x:Name="OpenDashboardBtn" Content="Dashboard öffnen" Padding="8" MinWidth="140" Margin="6,0"  Visibility="Hidden" />
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>
